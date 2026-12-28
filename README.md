@@ -38,19 +38,14 @@ I'm a final-year engineering student from New Delhi building AI systems, web app
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Samarth-Codes/RepoReady"><img alt="RepoReady project preview" src="https://raw.githubusercontent.com/Samarth-Codes/RepoReady/main/public/repoready.png" width="100%"/></a>
+<td colspan="2" align="center" valign="top">
+<a href="https://github.com/Samarth-Codes/RepoReady"><img alt="RepoReady project architecture illustration" src="assets/project-repoready.svg" width="50%"/></a>
 <br/>
 <img src="https://img.shields.io/badge/WEB-FF00FF?style=flat-square" alt="Web"/> <img src="https://img.shields.io/badge/DEV_TOOLS-06B6D4?style=flat-square" alt="Developer tools"/>
 <h3>RepoReady</h3>
 <p>A developer-learning prototype exploring repository architecture, dependencies and request flows.</p>
 <code>Next.js</code> <code>TypeScript</code>
 <br/><br/><a href="https://github.com/Samarth-Codes/RepoReady"><img alt="View RepoReady code" src="https://img.shields.io/badge/CODE-1A1A1A?style=for-the-badge&logo=github&logoColor=00FFFF"/></a>
-</td>
-<td width="50%" valign="top">
-<h3>◈ Beyond the code</h3>
-<p>Interested in AI agents, intelligent infrastructure, open source and developer tooling.</p>
-<p><a href="https://samarthcodes.tech">Explore my portfolio</a></p>
 </td>
 </tr>
 </table>
