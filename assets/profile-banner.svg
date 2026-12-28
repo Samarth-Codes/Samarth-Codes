@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="240" viewBox="0 0 980 240" role="img" aria-labelledby="title desc">
+<title id="title">Samarth Saxena — Software engineering and AI</title><desc id="desc">Dark navy banner with a gently pulsing signal network.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1627"/><stop offset="1" stop-color="#142940"/></linearGradient><radialGradient id="pulse"><stop stop-color="#69D8CB" stop-opacity=".25"/><stop offset="1" stop-color="#69D8CB" stop-opacity="0"/></radialGradient></defs>
+<rect width="980" height="240" rx="18" fill="url(#bg)"/>
+<path d="M0 198H980M0 201H980" stroke="#80A6BD" stroke-opacity=".13"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="42" y="53" font-size="14" fill="#69D8CB" letter-spacing="2">BUILD · LEARN · SHIP</text><text x="40" y="110" font-size="43" font-weight="700" fill="#F1F6FC">Samarth Saxena</text><text x="42" y="147" font-size="19" fill="#B8CDDF">Software engineering · AI systems · full-stack</text><text x="42" y="183" font-size="14" fill="#8CA9BE">NEW DELHI, INDIA  /  B.TECH 2027</text></g>
+<g stroke="#37657B" stroke-width="1.5" fill="none"><path d="M690 66L760 122L850 63L920 124L853 187L760 122L686 180"/><path d="M690 66L850 63M686 180L853 187M850 63L853 187"/></g>
+<circle cx="760" cy="122" r="35" fill="url(#pulse)"><animate attributeName="r" values="28;45;28" dur="6s" repeatCount="indefinite"/></circle>
+<g fill="#6BDACB"><circle cx="690" cy="66" r="4"/><circle cx="760" cy="122" r="7"/><circle cx="850" cy="63" r="4"/><circle cx="920" cy="124" r="4"/><circle cx="853" cy="187" r="4"/><circle cx="686" cy="180" r="4"/></g>
+<circle cx="760" cy="122" r="16" fill="none" stroke="#6BDACB" stroke-opacity=".5"><animate attributeName="r" values="12;27;12" dur="6s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;.1;.6" dur="6s" repeatCount="indefinite"/></circle>
+</svg>
