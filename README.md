@@ -80,7 +80,7 @@ A prototype exploring repository architecture, dependencies and how applications
 | Recognition | Achievement |
 | :--- | :--- |
 | 🥇 Smart Delhi Ideathon 2025 | Winner |
-| 🥈 NHAI Hackathon 2025 | Runner-up · 2nd of 138 entries |
+| 🥈 NHAI Hackathon 2025 | Runner-up · 2nd place |
 | 🌍 HPAIR 2026 | Selected delegate |
 | 🌱 UNESCO & POP Climate Leadership | Top 40 fellow |
 
